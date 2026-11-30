@@ -1,0 +1,202 @@
+.rundgaenge {
+  color: #22095d;
+}
+
+.rundgaenge-hero {
+  background: #22095d;
+  color: #f3f3fc;
+}
+
+.rundgaenge-orte,
+.rundgaenge-facts {
+  background: #f3f3fc;
+}
+
+.rundgaenge-hero__inner,
+.rundgaenge-orte__inner {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.rundgaenge-hero__inner {
+  min-height: 366px;
+  align-content: center;
+  padding-block: 48px;
+}
+
+.rundgaenge-hero h1 {
+  font: 300 48px/1.2 var(--display);
+}
+
+.rundgaenge-hero p {
+  font: 300 16px/24px var(--sans);
+}
+
+.rundgaenge-orte__inner {
+  align-items: center;
+  padding-block: 24px;
+}
+
+.rundgaenge-orte h2,
+.rundgaenge-facts h2 {
+  font: 400 32px/1.2 var(--display);
+}
+
+.rundgaenge-orte ul {
+  margin-top: 24px;
+  padding-left: 27px;
+  list-style: disc;
+  font: 400 18px/24px var(--sans);
+}
+
+.rundgaenge-orte__karte {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 600 / 640;
+  object-fit: contain;
+}
+
+.rundgaenge-liste {
+  background: #f3f3fc;
+}
+
+.rundgaenge-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
+  gap: 32px;
+  padding-block: 64px;
+}
+
+.rundgang-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #22095d;
+  background: #fdfeff;
+  color: #22095d;
+  text-decoration: none;
+}
+
+.rundgang-card__image {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  margin-bottom: 8px;
+  background: #d6e0ff;
+}
+
+.rundgang-card__image picture,
+.rundgang-card__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.rundgang-card__image img {
+  object-fit: cover;
+  object-position: center;
+  transition: transform .5s ease;
+}
+
+.rundgang-card h3 {
+  font: 600 24px/1.2 var(--display);
+  transition: color .15s ease;
+}
+
+.rundgang-card > p {
+  display: -webkit-box;
+  flex: 1;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  font: 300 16px/24px var(--sans);
+}
+
+.rundgang-card__link {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 44px;
+  color: #0035ff;
+  font: 500 16px/24px var(--sans);
+}
+
+.rundgang-card__link > img {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  transition: transform .2s ease;
+}
+
+a.rundgang-card::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  pointer-events: none;
+  opacity: 0;
+  background:
+    repeating-linear-gradient(90deg, #0035ff 0 4px, transparent 4px 8px) top left / 100% 4px no-repeat,
+    repeating-linear-gradient(90deg, #0035ff 0 4px, transparent 4px 8px) bottom left / 100% 4px no-repeat,
+    repeating-linear-gradient(180deg, #0035ff 0 4px, transparent 4px 8px) top left / 4px 100% no-repeat,
+    repeating-linear-gradient(180deg, #0035ff 0 4px, transparent 4px 8px) top right / 4px 100% no-repeat;
+  transition: opacity .2s ease;
+}
+
+@media (hover: hover) {
+  a.rundgang-card:hover {
+    border-color: transparent;
+  }
+  a.rundgang-card:hover::before { opacity: 1; }
+  a.rundgang-card:hover h3 { color: #0035ff; }
+  a.rundgang-card:hover .rundgang-card__image img { transform: scale(1.04); }
+  a.rundgang-card:hover .rundgang-card__link > img { transform: translateX(4px); }
+}
+
+a.rundgang-card:focus-visible {
+  border-color: transparent;
+  outline: none;
+}
+a.rundgang-card:focus-visible::before { opacity: 1; }
+a.rundgang-card:focus-visible h3 { color: #0035ff; }
+a.rundgang-card:focus-visible .rundgang-card__link > img { transform: translateX(4px); }
+
+.rundgaenge-facts {
+  padding-block: 84px;
+}
+
+.rundgaenge-facts__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  margin-top: 64px;
+}
+
+@media (max-width: 760px) {
+  .rundgaenge-hero__inner,
+  .rundgaenge-orte__inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .rundgaenge-hero__inner { min-height: 0; gap: 24px; padding-block: 64px; }
+  .rundgaenge-hero h1 { font-size: 36px; }
+  .rundgaenge-orte__karte { max-height: 560px; }
+  .rundgaenge-grid { padding-block: 48px; }
+  .rundgaenge-facts { padding-block: 48px; }
+  .rundgaenge-facts__grid { grid-template-columns: minmax(0, 1fr); gap: 40px; margin-top: 40px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a.rundgang-card::before,
+  .rundgang-card h3,
+  .rundgang-card__image img,
+  .rundgang-card__link > img { transition: none; }
+}
+
+@media (forced-colors: active) {
+  a.rundgang-card:hover::before,
+  a.rundgang-card:focus-visible::before { display: none; }
+  a.rundgang-card:hover,
+  a.rundgang-card:focus-visible { outline: 2px solid CanvasText; }
+}

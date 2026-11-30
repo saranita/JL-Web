@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>morgen war gestern – Jüdische Geschichte virtuell erleben</title>
+<meta name="description" content="Entdecke jüdische Geschichte über zwei digitale Zugänge: die VR-Erzählung „Jakob &amp; Ich“ zur NS-Zeit und virtuelle Rundgänge zu Orten jüdischer Geschichte in Schleswig-Holstein.">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/hero-mosaik.css">
+<link rel="preload" as="image" href="assets/header-schuelerin.webp">
+</head>
+<body>
+
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+<!-- ============ Kopfbereich ============ -->
+<header class="site-header flaeche-hell">
+  <div class="container nav-leiste">
+    <a class="logo-link" href="index.html" aria-label="morgen war gestern – zur Startseite">
+      <img class="logo" src="assets/logo.svg" width="147" height="56" alt="">
+    </a>
+
+    <button class="menue-knopf" type="button" aria-expanded="false" aria-controls="hauptnav" aria-label="Menü öffnen">
+      <span class="striche" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+
+    <nav class="hauptnav" id="hauptnav" aria-label="Hauptnavigation">
+      <ul>
+        <li class="hat-untermenue">
+          <button class="nav-link" type="button" aria-expanded="false" aria-controls="untermenue-vr">
+            VR-Erlebnis <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <ul class="untermenue" id="untermenue-vr" hidden>
+            <li><a href="vr-anwendung.html">Über Jakob &amp; Ich</a></li>
+            <li><a href="fuer-schulen.html">Für Schulen &amp; Bildung</a></li>
+            <li><a href="#">Für Museen und Kultur</a></li>
+          </ul>
+        </li>
+        <li><a class="nav-link" href="rundgaenge.html">Virtuelle Rundgänge</a></li>
+        <li><a class="btn btn--primary" href="#">Kontakt &amp; Buchung</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt">
+
+  <!-- ============ Hero ============ -->
+  <section class="hero flaeche-hell" aria-labelledby="hero-titel">
+    <div class="container">
+      <h1 id="hero-titel">Jüdische Geschichte virtuell erleben</h1>
+
+      <figure class="hero-bild">
+        <div class="hero-bild__rahmen">
+          <picture>
+            <source srcset="assets/header-schuelerin.webp" type="image/webp">
+            <img src="assets/header-schuelerin.jpg" width="1312" height="547" alt="Eine Schülerin mit VR-Brille steht vor einer großen Fensterfront und zeigt mit ausgestrecktem Arm in den Raum.">
+          </picture>
+          <!-- Hover: VR-Szene in 5 Pixel-Stufen -->
+          <span class="stufe stufe-1" aria-hidden="true"></span>
+          <span class="stufe stufe-2" aria-hidden="true"></span>
+          <span class="stufe stufe-3" aria-hidden="true"></span>
+          <span class="stufe stufe-4" aria-hidden="true"></span>
+          <span class="stufe stufe-5" aria-hidden="true"></span>
+        </div>
+        <figcaption>
+          <span class="heute">Schülerin, heute</span>
+          <span class="szene" aria-hidden="true">was sie sieht: Szene aus „Jakob &amp; Ich“</span>
+        </figcaption>
+      </figure>
+
+      <div class="hero-unten">
+        <p class="hero-intro">Entdecke jüdische Geschichte über zwei digitale Zugänge: eine VR-Erzählung zur NS-Zeit und virtuelle Rundgänge zu Orten jüdischer Geschichte. So wird Geschichte persönlicher, zugänglicher und konkreter erfahrbar.</p>
+        <div class="knopfreihe">
+          <a class="btn btn--primary" href="#vr-erlebnis">VR-Erlebnis entdecken</a>
+          <a class="btn btn--secondary" href="#rundgaenge">Rundgänge ansehen</a>
+        </div>
+      </div>
+    </div>
+
+    <img class="pixelkante" src="assets/pixelkante-start.svg" width="1440" height="126" alt="" aria-hidden="true">
+  </section>
+
+  <!-- ============ Über das Projekt ============ -->
+  <section class="ueber flaeche-blau" aria-labelledby="ueber-label">
+    <div class="container raster">
+      <h2 class="ueber__label" id="ueber-label">Über das Projekt</h2>
+      <div class="ueber__text">
+        <p class="lead">Von jüdischem Leben erzählen heute oft nur noch Orte, Friedhöfe, Archive und einzelne Erinnerungen. Vieles andere ist verschwunden — durch Verfolgung, Vernichtung und Verdrängung.</p>
+        <div class="trenner" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="ueber__fliess">
+          <p>Diese Spuren zu bewahren heißt, Geschichte zugänglich zu halten und Wissen weiterzugeben.</p>
+          <p>Digitale Formate schaffen dafür neue Zugänge. Sie machen historische Orte erfahrbar, vermitteln Hintergründe und eröffnen neue Perspektiven für Bildung und Öffentlichkeit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Zwei Zugänge ============ -->
+  <section class="zugaenge flaeche-violett" aria-labelledby="zugaenge-titel">
+    <div class="container">
+      <h2 class="zugaenge__titel" id="zugaenge-titel">Zwei Zugänge, ein gemeinsamer Fokus:</h2>
+
+      <article class="zugang zugang--vr" id="vr-erlebnis" aria-labelledby="vr-titel">
+        <div class="zugang__text">
+          <p class="eyebrow">VR-Erlebnis</p>
+          <h3 class="titel-m" id="vr-titel">Jakob &amp; Ich — eine VR-Erfahrung über Ausgrenzung und Verfolgung im NS-Regime</h3>
+          <p>Mit „Jakob &amp; Ich“ tauchst Du in die Geschichte eines jüdischen Lebens in der NS-Zeit ein. Die digitale VR-Erfahrung macht erfahrbar, wie Ausgrenzung und Verfolgung den Alltag veränderten.</p>
+          <div class="zugang__aktionen">
+            <a class="btn btn--secondary mit-pfeil" href="vr-anwendung.html">VR-Erlebnis erkunden</a>
+            <a class="link link--klein mit-pfeil" href="fuer-schulen.html">Für Schulen &amp; Lehrkräfte</a>
+            <a class="link link--klein mit-pfeil" href="#">Für Museen &amp; Kultur</a>
+          </div>
+        </div>
+        <img class="zugang__bild" src="assets/schulen-teaser.png" alt="">
+      </article>
+
+      <article class="zugang zugang--rundgaenge" id="rundgaenge" aria-labelledby="rundgaenge-titel">
+        <img class="zugang__bild" src="assets/start-rundgaenge.png" alt="">
+        <div class="zugang__text">
+          <p class="eyebrow">Virtuelle Rundgänge</p>
+          <h3 class="titel-m" id="rundgaenge-titel">Virtuell durch Orte jüdischer Geschichte</h3>
+          <p>Virtuelle Rundgänge führen zu Museen, Synagogen und Friedhöfen in Schleswig-Holstein. Sie sind unabhängig von der VR-Erzählung und frei im Browser zugänglich – zur Vorbereitung eines Besuchs, im Unterricht oder begleitend zu Ausstellungen.</p>
+          <div class="zugang__aktionen">
+            <a class="btn btn--secondary mit-pfeil" href="rundgaenge.html">Zu den Rundgängen</a>
+          </div>
+        </div>
+      </article>
+
+      <ul class="saeulen">
+        <li class="saeule">
+          <img src="assets/icon-erzaehlen.svg" width="32" height="32" alt="">
+          <h3>Persönlich erzählen</h3>
+          <p>„Jakob &amp; Ich“ eröffnet einen persönlichen Zugang zur NS-Zeit. Die VR-Anwendung macht erfahrbar, wie Ausgrenzung und Verfolgung das Leben eines einzelnen Menschen prägen.</p>
+        </li>
+        <li class="saeule">
+          <img src="assets/icon-orte.svg" width="32" height="32" alt="">
+          <h3>Orte zugänglich machen</h3>
+          <p>Die virtuellen Rundgänge erschließen Friedhöfe, Synagogen und weitere Orte jüdischer Geschichte digital. Sie helfen dabei, Spuren vor Ort sichtbar und verständlich zu machen.</p>
+        </li>
+        <li class="saeule">
+          <img src="assets/icon-vermitteln.svg" width="32" height="32" alt="">
+          <h3>Geschichte vermitteln</h3>
+          <p>Beide Formate machen jüdische Geschichte zugänglich: einmal über eine persönliche Erzählung, einmal über konkrete Orte. So ergänzen sie sich in der Vermittlung für Schule, Bildung und Öffentlichkeit.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ Partner ============ -->
+  <section class="partner flaeche-hell" aria-labelledby="partner-titel">
+    <div class="container">
+      <p class="eyebrow">Entwickelt mit starken Partnern</p>
+      <h2 class="titel-l" id="partner-titel">Gemeinsam mit erfahrenen Institutionen entstanden</h2>
+      <p class="partner__text">An der Entwicklung dieses Projekts waren Institutionen beteiligt, die fachliche, pädagogische und kulturelle Perspektiven eingebracht haben. Ihre Mitwirkung schafft Vertrauen und zeigt: Dieses Angebot ist sensibel entwickelt, professionell begleitet und inhaltlich fundiert. Eine Liste der Quellen, die bei der Erstellung des Projekts halfen, findest Du im <a class="link--unterstrichen" href="#">Quellenverzeichnis</a>.</p>
+
+      <ul class="partner__liste" aria-label="Partnerinstitutionen">
+        <li><img class="partner__museum" src="assets/schulen-partner-1.png" alt="Jüdisches Museum, Landesmuseen SH"></li>
+        <li class="partner__gemeinschaft"><img src="assets/schulen-partner-2.png" alt="Jüdische Gemeinschaft Schleswig-Holstein"></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="site-footer flaeche-blau vr-footer">
+  <div class="container">
+    <div class="raster footer-oben">
+      <a class="footer-marke vr-footer__brand" href="index.html" aria-label="morgen war gestern – zur Startseite">
+        <img class="vr-footer__logo" src="assets/vr-footer-bildmarke.svg" width="86" height="111" alt="">
+        <span class="vr-footer__wordmark">
+          <img class="vr-footer__title" src="assets/vr-footer-titel.svg" width="195" height="59" alt="">
+          <span class="footer-marke__claim">Jüdisches Leben<br>virtuell erleben</span>
+        </span>
+      </a>
+      <nav class="footer-nav" aria-label="Fußnavigation">
+        <ul>
+          <li><a class="link" href="#vr-erlebnis">Über das VR-Erlebnis</a></li>
+          <li><a class="link" href="fuer-schulen.html">Für Schulen &amp; Lehrkräfte</a></li>
+          <li><a class="link" href="#">Für Museen &amp; Kultur</a></li>
+        </ul>
+        <ul>
+          <li><a class="link" href="rundgaenge.html">Virtuelle Rundgänge</a></li>
+          <li><a class="link" href="#">Presse</a></li>
+        </ul>
+        <div class="vr-footer__contact">
+          <p>Du möchtest das VR-Erlebnis buchen oder hast Fragen zum Projekt? Wir beraten Dich gern.</p>
+          <button class="btn btn--secondary" type="button" aria-disabled="true">Kontakt &amp; Buchung</button>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer-linie" aria-hidden="true"></div>
+
+    <div class="footer-unten">
+      <span>2026 | Schleswig-Holsteinische Landesbibliothek</span>
+      <a href="#">Impressum</a>
+      <a href="#">Datenschutz</a>
+      <a href="#">Quellenverzeichnis</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

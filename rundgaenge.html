@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Virtuelle Rundgänge zu Orten jüdischer Geschichte in Schleswig-Holstein.">
+  <title>Virtuelle Rundgänge | morgen war gestern</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/rundgaenge.css">
+</head>
+<body>
+  <header class="site-header flaeche-hell">
+    <div class="container nav-leiste">
+      <a class="logo-link" href="index.html" aria-label="morgen war gestern – zur Startseite">
+        <img class="logo" src="assets/logo.svg" width="147" height="56" alt="">
+      </a>
+      <button class="menue-knopf" type="button" aria-expanded="false" aria-controls="hauptnav" aria-label="Menü öffnen">
+        <span class="striche" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+      <nav class="hauptnav" id="hauptnav" aria-label="Hauptnavigation">
+        <ul>
+          <li class="hat-untermenue">
+            <button class="nav-link" type="button" aria-expanded="false" aria-controls="untermenue-vr">
+              VR-Erlebnis <span class="chevron" aria-hidden="true"></span>
+            </button>
+            <ul class="untermenue" id="untermenue-vr" hidden>
+              <li><a href="vr-anwendung.html">Über Jakob &amp; Ich</a></li>
+              <li><a href="fuer-schulen.html">Für Schulen &amp; Bildung</a></li>
+              <li><a href="vr-anwendung.html#vor-ort">Für Museen und Kultur</a></li>
+            </ul>
+          </li>
+          <li><a class="nav-link" href="rundgaenge.html" aria-current="page">Virtuelle Rundgänge</a></li>
+          <li><a class="btn btn--primary" href="vr-anwendung.html#vor-ort">Kontakt &amp; Buchung</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="rundgaenge" id="inhalt">
+    <section class="rundgaenge-hero" aria-labelledby="rundgaenge-title">
+      <div class="vr-container rundgaenge-hero__inner">
+        <h1 id="rundgaenge-title">Virtuelle Rundgänge</h1>
+        <p>Entdecke virtuelle Rundgänge zu Orten jüdischer Geschichte in Schleswig-Holstein. Die Touren führen durch Museen, Synagogen, Friedhöfe und Stadträume – frei im Browser, zur Vorbereitung eines Besuchs, im Unterricht oder begleitend zu Ausstellungen.</p>
+      </div>
+    </section>
+
+    <section class="rundgaenge-orte" aria-labelledby="rundgaenge-orte-title">
+      <div class="vr-container rundgaenge-orte__inner">
+        <div>
+          <h2 id="rundgaenge-orte-title">Neun Rundgänge an sechs Orten</h2>
+          <ul>
+            <li>Stadtrundgang Kiel</li>
+            <li>Synagoge Waitzstraße Kiel</li>
+            <li>Synagoge Bad Segeberg</li>
+            <li>Neuer jüdischer Friedhof Bad Segeberg</li>
+            <li>Jüdischer Friedhof Moisling</li>
+            <li>Carlebach Synagoge Lübeck</li>
+            <li>Jüdisches Museum Rendsburg</li>
+            <li>Jüdischer Friedhof Stockelsdorf</li>
+            <li>Jüdischer Friedhof Elmshorn</li>
+          </ul>
+        </div>
+        <img class="rundgaenge-orte__karte" src="assets/rundgaenge-karte-neu.jpg" width="1056" height="1008" alt="Karte von Schleswig-Holstein mit den Orten der Rundgänge">
+      </div>
+    </section>
+
+    <section class="rundgaenge-liste" aria-label="Alle virtuellen Rundgänge">
+      <div class="vr-container rundgaenge-grid">
+        <a class="rundgang-card" role="link" aria-disabled="true" tabindex="0">
+          <div class="rundgang-card__image">
+            <picture>
+              <source type="image/webp" srcset="assets/rundgaenge-museum-480.webp 480w, assets/rundgaenge-museum-638.webp 638w" sizes="(max-width: 760px) calc(100vw - 90px), 366px">
+              <img src="assets/rundgaenge-museum.jpg" width="638" height="398" alt="" loading="lazy">
+            </picture>
+          </div>
+          <h3>Jüdisches Museum Rendsburg</h3>
+          <p>Der digitale Rundgang führt durch Sammlung, Hausgeschichte und regionale Bezüge jüdischen Lebens in Rendsburg.</p>
+          <span class="rundgang-card__link">Rundgang starten <img src="assets/rundgaenge-extern.svg" width="16" height="16" alt=""></span>
+        </a>
+        <a class="rundgang-card" href="https://my.matterport.com/show/?m=BfeLun688rx">
+          <div class="rundgang-card__image">
+            <picture>
+              <source type="image/webp" srcset="assets/rundgaenge-moisling-480.webp 480w, assets/rundgaenge-moisling-850.webp 850w" sizes="(max-width: 760px) calc(100vw - 90px), 366px">
+              <img src="assets/rundgaenge-moisling.jpg" width="850" height="564" alt="" loading="lazy">
+            </picture>
+          </div>
+          <h3>Jüdischer Friedhof Moisling</h3>
+          <p>Der Rundgang verbindet den Friedhof in Lübeck-Moisling mit historischen Informationen zu Ort und Bestattungskultur.</p>
+          <span class="rundgang-card__link">Rundgang starten <img src="assets/rundgaenge-extern.svg" width="16" height="16" alt=""></span>
+        </a>
+        <a class="rundgang-card" role="link" aria-disabled="true" tabindex="0">
+          <div class="rundgang-card__image"></div>
+          <h3>Jüdischer Friedhof Stockelsdorf</h3>
+          <p>Der Rundgang führt über den jüdischen Friedhof in Stockelsdorf.</p>
+          <span class="rundgang-card__link">Rundgang starten <img src="assets/rundgaenge-extern.svg" width="16" height="16" alt=""></span>
+        </a>
+        <a class="rundgang-card" role="link" aria-disabled="true" tabindex="0">
+          <div class="rundgang-card__image"></div>
+          <h3>Carlebach Synagoge Lübeck</h3>
+          <p>Die Carlebach Synagoge in Lübeck wird als historischer und gegenwärtiger Ort jüdischen Lebens digital erschlossen.</p>
+          <span class="rundgang-card__link">Rundgang starten <img src="assets/rundgaenge-extern.svg" width="16" height="16" alt=""></span>
+        </a>
+        <a class="rundgang-card" role="link" aria-disabled="true" tabindex="0">
+          <div class="rundgang-card__image"></div>
+          <h3>Synagoge Bad Segeberg</h3>
+          <p>Der Rundgang zeigt die Synagoge in Bad Segeberg und ihre Bedeutung im lokalen Kontext jüdischer Geschichte.</p>
+          <span class="rundgang-card__link">Rundgang starten <img src="assets/rundgaenge-extern.svg" width="16" height="16" alt=""></span>
+        </a>
+        <a class="rundgang-card" role="link" aria-disabled="true" tabindex="0">
+          <div class="rundgang-card__image"></div>
+          <h3>Neuer jüdischer Friedhof Bad Segeberg</h3>
+          <p>Der Rundgang präsentiert den neuen jüdischen Friedhof in Bad Segeberg und seine historische Bedeutung.</p>
+          <span class="rundgang-card__link">Rundgang starten <img src="assets/rundgaenge-extern.svg" width="16" height="16" alt=""></span>
+        </a>
+        <a class="rundgang-card" role="link" aria-disabled="true" tabindex="0">
+          <div class="rundgang-card__image"></div>
+          <h3>Stadtrundgang Kiel</h3>
+          <p>Der Stadtrundgang Kiel verbindet Orte jüdischer Geschichte im Stadtraum.</p>
+          <span class="rundgang-card__link">Rundgang starten <img src="assets/rundgaenge-extern.svg" width="16" height="16" alt=""></span>
+        </a>
+        <a class="rundgang-card" role="link" aria-disabled="true" tabindex="0">
+          <div class="rundgang-card__image"></div>
+          <h3>Jüdischer Friedhof Elmshorn</h3>
+          <p>Der Rundgang führt über den jüdischen Friedhof in Elmshorn.</p>
+          <span class="rundgang-card__link">Rundgang starten <img src="assets/rundgaenge-extern.svg" width="16" height="16" alt=""></span>
+        </a>
+        <a class="rundgang-card" role="link" aria-disabled="true" tabindex="0">
+          <div class="rundgang-card__image"></div>
+          <h3>Synagoge Waitzstraße Kiel</h3>
+          <p>Der Rundgang zeigt die Synagoge in der Waitzstraße in Kiel.</p>
+          <span class="rundgang-card__link">Rundgang starten <img src="assets/rundgaenge-extern.svg" width="16" height="16" alt=""></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="rundgaenge-facts" aria-labelledby="rundgaenge-facts-title">
+      <div class="vr-container">
+        <h2 id="rundgaenge-facts-title">Warum digitale Rundgänge?</h2>
+        <div class="rundgaenge-facts__grid">
+          <article class="vr-fact">
+            <img src="assets/rundgaenge-pin.svg" width="32" height="32" alt="">
+            <h3>Von überall zugänglich</h3>
+            <p>Orte ohne Anreise entdecken – auch wenn ein Besuch vor Ort nicht möglich ist.</p>
+          </article>
+          <article class="vr-fact">
+            <img src="assets/rundgaenge-wissen.svg" width="32" height="32" alt="">
+            <h3>Geschichte besser verstehen</h3>
+            <p>Texte, Bilder und Stimmen machen historische Orte und ihre Geschichten greifbar.</p>
+          </article>
+          <article class="vr-fact">
+            <img src="assets/rundgaenge-sichern.svg" width="32" height="32" alt="">
+            <h3>Für die Zukunft gesichert</h3>
+            <p>Der heutige Zustand bleibt digital dokumentiert – auch bei Veränderung oder Verlust.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer flaeche-blau vr-footer">
+    <div class="container">
+      <div class="raster footer-oben">
+        <a class="footer-marke vr-footer__brand" href="index.html" aria-label="morgen war gestern – zur Startseite">
+          <img class="vr-footer__logo" src="assets/vr-footer-bildmarke.svg" width="86" height="111" alt="">
+          <span class="vr-footer__wordmark">
+            <img class="vr-footer__title" src="assets/vr-footer-titel.svg" width="195" height="59" alt="">
+            <span class="footer-marke__claim">Jüdisches Leben<br>virtuell erleben</span>
+          </span>
+        </a>
+        <nav class="footer-nav" aria-label="Fußnavigation">
+          <ul>
+            <li><a class="link" href="vr-anwendung.html">Über das VR-Erlebnis</a></li>
+            <li><a class="link" href="fuer-schulen.html">Für Schulen &amp; Lehrkräfte</a></li>
+            <li><a class="link" href="vr-anwendung.html#vor-ort">Für Museen &amp; Kultur</a></li>
+          </ul>
+          <ul>
+            <li><a class="link" href="rundgaenge.html" aria-current="page">Virtuelle Rundgänge</a></li>
+            <li><a class="link" href="#">Presse</a></li>
+          </ul>
+          <div class="vr-footer__contact">
+            <p>Du möchtest das VR-Erlebnis buchen oder hast Fragen zum Projekt? Wir beraten Dich gern.</p>
+            <button class="btn btn--secondary" type="button" aria-disabled="true">Kontakt &amp; Buchung</button>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-linie" aria-hidden="true"></div>
+      <div class="footer-unten">
+        <span>2026 | Schleswig-Holsteinische Landesbibliothek</span>
+        <a href="#">Impressum</a>
+        <a href="#">Datenschutz</a>
+        <a href="#">Quellenverzeichnis</a>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
